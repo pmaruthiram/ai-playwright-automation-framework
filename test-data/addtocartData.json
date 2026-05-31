@@ -1,0 +1,26 @@
+{
+   "dev": {
+  "productName": "apple",
+  "expectedProduct": {
+    "name": "Apple - 1 Kg",
+    "price": "₹120"
+  },
+  "successMessage": "Thank you, your order has been placed successfully"
+},
+  "qa": {
+    "productName": "banana",
+    "expectedProduct": {
+      "name": "Banana - 1 Kg",
+      "price": "₹60"
+    },
+    "successMessage": "Thank you, your order has been placed successfully"
+  },
+  "prod": {
+    "productName": "orange",
+    "expectedProduct": {
+      "name": "Orange - 1 Kg",
+      "price": "₹80"
+    },
+    "successMessage": "Thank you, your order has been placed successfully"
+  }
+}

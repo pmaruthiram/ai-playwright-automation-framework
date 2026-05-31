@@ -1,0 +1,49 @@
+{
+  "dev": {
+    "validUsers": {
+      "admin": {
+        "username": "admin_dev",
+        "password": "Admin@123",
+        "role": "Administrator"
+      },
+      "standardUser": {
+        "username": "testingmaterial1@gmail.com",
+        "password": "Test@123",
+        "role": "User",
+        "title": "Let's Shop"
+      }
+    },
+    "invalidUsers": {
+      "wrongPassword": {
+        "username": "admin_dev",
+        "password": "Wrong@123",
+        "errorMessage": "Invalid credentials"
+      },
+      "blankCredentials": {
+        "username": "",
+        "password": "",
+        "errorMessage": "Username is required"
+      }
+    }
+  },
+  "qa": {
+    "validUsers": {
+      "admin": {
+        "username": "admin_qa",
+        "password": "Admin@123",
+        "role": "Administrator"
+      }
+    },
+    "invalidUsers": {
+      "lockedUser": {
+        "username": "locked_qa",
+        "password": "Admin@123",
+        "errorMessage": "Account locked"
+      }
+    }
+  },
+  "prod": {
+    "validUsers": {},
+    "invalidUsers": {}
+  }
+}

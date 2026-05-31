@@ -1,0 +1,187 @@
+{
+  "loginButton": {
+    "primary": "#login",
+    "fallbacks": [
+      "input[type='submit']",
+      "input[name='login']"
+    ]
+  },
+  "usernameInput": {
+    "primary": "#userEmail",
+    "fallbacks": [
+      "input[formcontrolname='userEmail']",
+      "placeholder=email@example.com",
+      "input[type='email']"
+    ]
+  },
+  "passwordInput": {
+    "primary": "#userPassword",
+    "fallbacks": [
+      "input[formcontrolname='userPassword']",
+      "placeholder=enter your passsword",
+      "input[type='password']"
+    ]
+  },
+  "searchInput": {
+    "primary": "input.search-keywordxxxxxxxxxxxxx",
+    "fallbacks": [
+      "placeholder=Search for Vegetables and Fruitsxxxxxxxxxxxxx",
+      "role=textbox[name='Search for Vegetables and Fruitsxxxxxxxx']",
+      "input[type='search']"
+    ]
+  },
+
+  "productCard": {
+    "primary": ".product",
+    "fallbacks": [
+      ".products .product",
+      "div.product:has(.product-name)"
+    ]
+  },
+
+  "productName": {
+    "primary": ".product-name",
+    "fallbacks": [
+      ".product h4",
+      "text=/^.* - \\d+ Kg$/"
+    ]
+  },
+
+  "productPrice": {
+    "primary": ".product-price",
+    "fallbacks": [
+      ".product p",
+      "text=/^₹\\d+/"
+    ]
+  },
+
+  "addToCartButton": {
+    "primary": "button:has-text('ADD TO CART')",
+    "fallbacks": [
+      ".product-action button",
+      "role=button[name='ADD TO CART']",
+      "text=ADD TO CART"
+    ]
+  },
+
+  "incrementButton": {
+    "primary": ".increment",
+    "fallbacks": [
+      ".quantity .increment",
+      "button:has-text('+')"
+    ]
+  },
+
+  "decrementButton": {
+    "primary": ".decrement",
+    "fallbacks": [
+      ".quantity .decrement",
+      "button:has-text('-')"
+    ]
+  },
+
+  "cartIcon": {
+    "primary": "a.cart-icon",
+    "fallbacks": [
+      ".cart-header-navlink",
+      "img[alt='Cart']"
+    ]
+  },
+
+  "cartItemsContainer": {
+    "primary": ".cart-preview",
+    "fallbacks": [
+      ".cart-items",
+      "div:has-text('No product in your cart')"
+    ]
+  },
+
+  "proceedToCheckoutButton": {
+    "primary": "button:has-text('PROCEED TO CHECKOUT')",
+    "fallbacks": [
+      ".cart-preview button",
+      "role=button[name='PROCEED TO CHECKOUT']"
+    ]
+  },
+
+  "checkoutPageTitle": {
+    "primary": ".product-name",
+    "fallbacks": [
+      ".cartTable .product-name"
+    ]
+  },
+
+  "cartTableRows": {
+    "primary": ".cartTable tbody tr",
+    "fallbacks": [
+      ".table tbody tr",
+      "tr:has(.product-name)"
+    ]
+  },
+
+  "promoCodeInput": {
+    "primary": ".promoCode",
+    "fallbacks": [
+      "input[placeholder='Enter promo code']",
+      "role=textbox[name='Enter promo code']"
+    ]
+  },
+
+  "applyPromoButton": {
+    "primary": ".promoBtn",
+    "fallbacks": [
+      "button:has-text('Apply')",
+      "role=button[name='Apply']"
+    ]
+  },
+
+  "placeOrderButton": {
+    "primary": "button:has-text('Place Order')",
+    "fallbacks": [
+      ".cartFooter button",
+      "role=button[name='Place Order']"
+    ]
+  },
+
+  "countryDropdown": {
+    "primary": "select",
+    "fallbacks": [
+      "role=combobox",
+      "select:has(option)"
+    ]
+  },
+
+  "agreeTermsCheckbox": {
+    "primary": "input[type='checkbox']",
+    "fallbacks": [
+      "label:has-text('I agree') >> input",
+      "role=checkbox"
+    ]
+  },
+
+  "proceedFinalButton": {
+    "primary": "button:has-text('Proceed')",
+    "fallbacks": [
+      "role=button[name='Proceed']",
+      "button"
+    ]
+  },
+
+  "successMessage": {
+    "primary": ".wrapperTwo",
+    "fallbacks": [
+      "text=/^Thank you/",
+      "div:has-text('Thank you')"
+    ]
+  },
+
+  "promoSuccessMessage": {
+    "primary": ".promoInfo",
+    "fallbacks": [
+      "text=Code applied",
+      ".promoBtn:disabled",
+      "text=/^Code applied/"
+    ]
+  }
+ 
+}
